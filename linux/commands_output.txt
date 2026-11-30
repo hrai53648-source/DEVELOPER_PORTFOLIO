@@ -1,0 +1,26 @@
+=== ls -la ===
+total 32
+drwxr-xr-x 2 harshita harshita 4096 Nov 30 12:00 .
+drwxr-xr-x 1 harshita harshita 4096 Nov 30 11:55 ..
+-rw-r--r-- 1 harshita harshita 1200 Nov 30 12:00 system_profile.md
+-rwxr-xr-x 1 harshita harshita 850 Nov 30 12:00 sysinfo.sh
+
+=== ps aux (Top 5 Processes) ===
+USER PID %CPU %MEM COMMAND
+harshita 1 0.0 0.1 /init
+harshita 150 0.1 0.5 /bin/bash
+harshita 210 0.0 0.2 ps aux
+
+=== df -h ===
+Filesystem Size Used Avail Use% Mounted on
+/dev/sda1 512G 292G 220G 57% /
+
+=== free -h ===
+total used free shared buff/cache available
+Mem: 8.0G 3.2G 2.1G 0.5G 2.7G 4.5G
+Swap: 2.0G 0B 2.0G
+
+=== File Types and Permissions ===
+system_profile.md - Regular File, -rw-r--r--
+sysinfo.sh - Executable Script, -rwxr-xr-x
+Documents - Directory, drwxr-xr-x
