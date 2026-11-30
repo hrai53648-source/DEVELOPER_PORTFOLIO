@@ -1,0 +1,4 @@
+Name: Harshita Rai
+OS: Linux
+User: harshita
+Commands: uname -a, whoami, date, lscpu, free -h, df -h
