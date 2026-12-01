@@ -1,0 +1,110 @@
+### *CAPSTONE PROJECT REPORT*
+
+*Title:* DEVELOPER PORTFOLIO
+
+*Name:* Harshita Rai
+*Roll No:* 2601660016
+*Course:* BCA - Cyber Security
+*Project:* Capstone Project - Developer Portfolio
+
+---
+
+### *1. AIM*
+
+The aim of this Capstone Project is to build a complete Developer Portfolio using Linux, Bash Scripting, GitHub, API and Python.
+
+The main objectives are:
+- To understand Linux operating system and basic commands
+- To learn Bash Scripting for automation
+- To use Git and GitHub for version control and project hosting
+- To understand API and Python basics
+- To create a professional Portfolio and LinkedIn profile for career growth
+
+### *2. INTRODUCTION*
+
+In this project, I created a Developer Portfolio on GitHub. The portfolio contains all my learning work, scripts, screenshots and system information.
+
+*GitHub Repository Name:* DEVELOPER_PORTFOLIO
+
+*Folders in Repository:*
+- Linux
+- API
+- PORTFOLIO
+- ShellScripts
+- Screenshot
+
+*My System Profile:*
+- Hostname: Harshita-Laptop
+- OS: Windows 11 / Ubuntu (WSL)
+- CPU: Intel Core i5
+- RAM: 8 GB
+- Disk: 512 GB
+- Uptime: 2 hrs 15 mins
+
+### *3. PROCEDURE / STEPS FOLLOWED*
+
+*Step 1: Linux Basics*
+I installed Ubuntu on WSL and practiced Linux commands like `pwd`, `ls`, `cd`, `mkdir`, `cat`, `whoami`, `uname`, `hostname`, `uptime`, `free`, `df -h`, `lscpu`.
+
+*Step 2: Bash Scripting*
+I created two main scripts:
+
+*a) http://sysinfo.sh - System Information Report*
+This script shows:
+- Hostname, Username, Date and Time
+- OS, Kernel, Uptime
+- CPU, RAM, Disk Usage
+- IP Address
+
+Command used:
+chmod +x sysinfo.sh
+./sysinfo.sh
+*b) http://backup.sh - Auto Backup with Timestamp*
+This script creates a backup folder with current date and time and copies important files in it.
+
+Command used:
+chmod +x backup.sh
+./backup.sh
+*Step 3: Git & GitHub*
+- Created GitHub account
+- Created repository named DEVELOPER_PORTFOLIO
+- Used commands: `git init`, `git add .`, `git commit -m`, `git push`
+- Uploaded all folders, scripts and screenshots
+
+*Step 4: API & Python*
+- Learned about API basics
+- Used Python to fetch data from API
+- Verified Manual + Bash calculation:
+Decimal 75 = Binary 1001011
+
+*Step 5: Portfolio & LinkedIn*
+- Created PORTFOLIO folder with my details
+- Updated LinkedIn profile with skills and project link
+
+### *4. RESULT / OUTPUT*
+
+- Successfully created GitHub Repository: DEVELOPER_PORTFOLIO
+- http://sysinfo.sh executed successfully and showed full system report
+- http://backup.sh created backup with timestamp successfully
+- Binary conversion verified correctly
+- Portfolio is live on GitHub and ready to share with recruiters
+
+*Skills Gained:*
+Linux | Bash Scripting | Git & GitHub | API | Python | Portfolio Development
+
+### *5. CONCLUSION*
+
+Through this Capstone Project, I learned how a real developer works - from Linux terminal to GitHub hosting. This project improved my technical skills, confidence and professional profile.
+
+This portfolio will help me in internships, jobs and future learning in the field of Cyber Security. I have understood the importance of practical learning along with theoretical knowledge
+*
+
+I would like to thank my respected Sir/Ma'am for giving me this opportunity to work on this Capstone Project and for their continuous guidance and support throughout the project.
+
+*Thank You!*
+
+---
+*Submitted By:*
+*Harshita Rai*
+*BCA - Cyber Security*
+*Roll No: 2601660016
